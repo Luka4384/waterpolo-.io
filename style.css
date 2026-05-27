@@ -1,0 +1,44 @@
+body{
+    background-color:#00d9ff;
+    font-family:Arial;
+}
+
+.box{
+    background-color:#1f2f5c;
+    color:white;
+    width: 1500px;
+    height: 800px;
+    margin: 80px auto;
+    padding: 10px;
+}
+
+.menu a{
+    color:yellow;
+    text-decoration:none;
+    margin-right:30px;
+    font-size:50px;
+}
+
+h1{
+    color:#00d9ff;
+    font-size:80px;
+}
+
+h2{
+    color:#00d9ff;
+}
+
+button{
+    background-color:#00d9ff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+img{
+    width: 800px;
+    border-radius:800px;
+    float:right;
+}
